@@ -1,0 +1,14 @@
+title: "Claude Codeと協業して1日でChrome拡張2本をWeb Storeに申請した話"
+summary: "副業・資金なし・人脈なしの制約の中でClaude Codeと協業し、1日でChrome拡張2本を開発からChrome Web Store申請まで完結させた実録。アイデア出し・開発・詰まったポイント・申請手順を全部書いた。"
+topics: ["chrome拡張", "claudecode", "個人開発", "副業", "javascript"]
+published: false
+price: 1000
+cover_image: ""
+chapters:
+  - 00_intro
+  - 01_why-chrome
+  - 02_idea
+  - 03_dual-subtitle
+  - 04_ai-prompter
+  - 05_web-store
+  - 06_conclusion
